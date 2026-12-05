@@ -1,7 +1,6 @@
-# Hi, I'm Peter Wainaina | Frontend Engineer
+# Hi, I'm Peter Wainaina | Software developer
 
-I build production-ready applications with a focus on performance, component architecture, and clearly reasoned technical decisions leading development from requirements to deployment.
-I enjoy documenting architectural choices and giving specific actionable code feedback and am open to collaborations.
+I focus on building responsive, intuitive, and accessible web experiences. I enjoy translating ideas into functional interfaces, exploring modern web technologies and continuously refining my approach to writing clean, maintainable code.
 
 ## Technical Skills
 
@@ -18,7 +17,6 @@ I enjoy documenting architectural choices and giving specific actionable code fe
 - TailwindCSS
 - Vite
 - shadcn/ui
-- SvelteKit
 - Next.js
 
 ### Tools & Workflow
